@@ -1,0 +1,2 @@
+-Pravljenje vidljive granice nakon koje ukoliko neprijatelj stigne do nje, korisnik gubi zivot,a brzina neprijatelja se udvostrucuje  
+-Implementiranje dugmeta za pauziranje igrice
